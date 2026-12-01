@@ -7,7 +7,6 @@ n8n · LLM integrations · REST APIs · Webhooks · Next.js · Supabase
 </div>
 
 ## About
-- Sumit Gupta is my real name; Zerex is my nickname.
 - I build practical automation with input validation, recoverable failures and clear documentation.
 - Open to remote freelance and contract opportunities.
 
@@ -22,8 +21,9 @@ n8n · LLM integrations · REST APIs · Webhooks · Next.js · Supabase
 ### [PawMarket — Backend & Payment Automation](https://github.com/sumitgupta2008/pawmarket-automation)
 - Independent Next.js/Supabase/Stripe Connect TEST-mode backend project.
 - Staged payments, verified webhooks, seller transfers, refunds and reconciliation.
+- Verified TEST journey: £200 sale price, £10 commission and one automated £190 seller transfer; no bank payout claimed.
 - Sanitized case study only; private application source is excluded.
-- Focused offline tests: 70/71 passed; one proxy restriction assertion remains unresolved.
+- 72/72 focused offline tests passed, including proxy and refund-review authorization boundaries.
 
 ## Working style
 - Validate external inputs and AI outputs.
